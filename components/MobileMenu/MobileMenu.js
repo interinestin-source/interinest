@@ -9,7 +9,8 @@ const menus = [
     { id: 2, title: 'About',     link: '/home#about-us' },
     { id: 3, title: 'Designers', link: '/designers' },
     { id: 4, title: 'Projects',  link: '/projects' },
-    { id: 5, title: 'Contact',   link: '/contact' },
+    { id: 5, title: 'Blog',      link: '/blog' },
+    { id: 6, title: 'Contact',   link: '/contact' },
 ];
 
 const MobileMenu = () => {

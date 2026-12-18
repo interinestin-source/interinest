@@ -11,6 +11,7 @@ import {
   Barcode,
   ShoppingBagIcon,
   User2,
+  Newspaper,
 } from "lucide-react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
@@ -85,6 +86,7 @@ const navigation: SidebarItem[] = [
     { name: "Designers", path: "/dashboard/admin/designers", icon: User2 },
     { name: "Users", path: "/dashboard/admin/users", icon: User2 },
     { name: "Enquiries", path: "/dashboard/admin/enquiries", icon: HelpCircle },
+    { name: "Blog", path: "/dashboard/admin/blogs", icon: Newspaper },
 
 
 

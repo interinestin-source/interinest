@@ -20,6 +20,8 @@ function MyApp({ Component, pageProps }) {
       <PersistGate loading={null} persistor={persistor}>
         <Head>
           <title>Interior Designers in India for Home &amp; Office | Interinest</title>
+          {/* Default description — lives here (not _document.js) so pages can override it via next/head */}
+          <meta name="description" content="Find affordable interior designers in India for homes, cafes, offices, and commercial spaces. Compare portfolios and hire the right designer for your project." />
           <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
           <link rel="icon" type="image/x-icon" href="/favicon.ico" />
           <link rel="shortcut icon" href="/favicon.svg" />

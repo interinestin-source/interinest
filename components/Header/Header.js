@@ -129,6 +129,11 @@ const Header = (props) => {
                         Projects
                       </Link>
                     </li>
+                    <li>
+                      <Link onClick={ClickHandler} href="/blog">
+                        Blog
+                      </Link>
+                    </li>
                     {/* <li className="menu-item-has-children">
                       <Link href="/service">Service</Link>
                       <ul className="sub-menu">
