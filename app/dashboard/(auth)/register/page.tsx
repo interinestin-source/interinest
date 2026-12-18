@@ -488,9 +488,9 @@ export default function RegisterPage() {
 
           <p className="mt-6 text-[11px] leading-relaxed text-slate-500">
             By continuing, you agree to Interinest&apos;s{" "}
-            <Link href="#" className="font-medium text-[#7593b4] hover:underline">Terms</Link>{" "}
+            <Link href="/terms" target="_blank" className="font-medium text-[#7593b4] hover:underline">Terms</Link>{" "}
             and{" "}
-            <Link href="#" className="font-medium text-[#7593b4] hover:underline">Privacy Policy</Link>.
+            <Link href="/privacy" target="_blank" className="font-medium text-[#7593b4] hover:underline">Privacy Policy</Link>.
           </p>
         </div>
         </div>

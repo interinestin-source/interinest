@@ -98,7 +98,7 @@ const Footer = (props) => {
                             <ul>
                                 <li>&copy; 2026 Interinest. All Rights
                                     Reserved.</li>
-                                <li><Link onClick={ClickHandler} href="/">Terms of use |</Link> <Link onClick={ClickHandler} href="/">Privacy Environmental Policy</Link></li>
+                                <li><Link onClick={ClickHandler} href="/terms">Terms &amp; Conditions</Link> | <Link onClick={ClickHandler} href="/privacy">Privacy Policy</Link></li>
                             </ul>
                         </div>
                     </div>

@@ -356,6 +356,13 @@ export default function AuthEnquiryModal({ context, onSuccess, onClose }) {
                   )}
                 </button>
 
+                <p style={{ textAlign: 'center', fontSize: 11, color: '#94a3b8', marginTop: 12, lineHeight: 1.5 }}>
+                  By continuing, you agree to our{' '}
+                  <a href="/terms" target="_blank" rel="noopener noreferrer" style={{ color: ACCENT, fontWeight: 600, textDecoration: 'none' }}>Terms</a>
+                  {' '}and{' '}
+                  <a href="/privacy" target="_blank" rel="noopener noreferrer" style={{ color: ACCENT, fontWeight: 600, textDecoration: 'none' }}>Privacy Policy</a>.
+                </p>
+
                 <p style={{ textAlign: 'center', fontSize: 12, color: '#94a3b8', marginTop: 14 }}>
                   Already have an account?{' '}
                   <a href="/dashboard/login" style={{ color: ACCENT, fontWeight: 600, textDecoration: 'none' }}>Log in</a>
